@@ -1,0 +1,5 @@
+Generative AI Engineer - Fresher
+
+We are looking for a Computer Science or AI graduate with strong Python,
+basic Generative AI, LLMs and NLP knowledge, REST APIs, Git and databases.
+Experience with SQL, Flask and machine learning projects is preferred.

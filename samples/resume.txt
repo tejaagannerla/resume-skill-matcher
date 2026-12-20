@@ -1,0 +1,4 @@
+B.Tech graduate in Computer Science and Engineering (AI & ML).
+Skills: Python, Java, SQL, MySQL, MongoDB, HTML, CSS, JavaScript, Flask,
+Machine Learning, Deep Learning, NLP, scikit-learn, TensorFlow, Pandas,
+NumPy, Git, GitHub, Data Structures, Android Studio, Unity and C#.
