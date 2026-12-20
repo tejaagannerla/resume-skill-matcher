@@ -84,4 +84,4 @@ resume-skill-matcher/
 ## Author
 
 **Gannerla Nikhil Teja** · [GitHub](https://github.com/tejaagannerla) ·
-[LinkedIn](https://www.linkedin.com/in/tejaa-gannerla-20250930)
+[LinkedIn](https://www.linkedin.com/in/gannerla-nikhil-teja-202509308)
